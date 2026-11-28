@@ -1,0 +1,28 @@
+node_modules/
+.next/
+# Build-Verzeichnisse weiterer Instanzen, siehe FLYER_DIST_DIR.
+.next-*/
+out/
+build/
+
+data/
+*.db
+!demo/sonnenflyer-demo.db
+*.db-journal
+*.db-wal
+
+.env
+.env.local
+
+next-env.d.ts
+*.tsbuildinfo
+import-log.txt
+*-server*.log
+shot*.png
+# Zwischenergebnisse der Selbstkontrolle
+pdf-seite-*.png
+*.pdf
+
+.DS_Store
+Thumbs.db
+
